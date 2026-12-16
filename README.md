@@ -1,27 +1,4 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,60:1a1505,100:3d3200&height=200&section=header&text=BETARIKO&fontSize=64&fontColor=FFD24A&fontAlignY=40&desc=IT%20Specialist%20%C2%B7%20SysAdmin%20%C2%B7%20Web%20Developer&descSize=16&descColor=d1d5db&descAlignY=62" alt="Betariko" />
-
-<a href="https://bio.betariko.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3200&pause=900&color=FFD24A&center=true&vCenter=true&width=720&height=40&lines=Fiber+optic+%C2%B7+Network+%C2%B7+WiFi+%26+LAN;AI+agents+%26+workflow+automation;Web+apps+%26+monitoring+dashboards;Docker+%C2%B7+Linux+%C2%B7+Security" alt="typing" />
-</a>
-
-<br/>
-
-![Status](https://img.shields.io/badge/●_Available_for_new_work-0a0a0a?style=for-the-badge&labelColor=0a0a0a&color=FFD24A)
-
-[![Website](https://img.shields.io/badge/bio.betariko.com-FFD24A?style=for-the-badge&logo=googlechrome&logoColor=0a0a0a)](https://bio.betariko.com)
-[![Telegram](https://img.shields.io/badge/Send_your_brief-0a0a0a?style=for-the-badge&logo=telegram&logoColor=FFD24A)](https://t.me/betarikodigital)
-[![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=FFD24A)](mailto:betarikodigital@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=FFD24A)](https://www.linkedin.com/in/betadigital/)
-
-</div>
-
-<br/>
-
-<img align="left" width="110" src="https://github.com/betariko.png?size=200" alt="Betariko" />
-
-**Betariko**<br/>
 I deliver IT projects for companies and fix tech for homes and small shops.
 Send your need in writing, in English or Bahasa Indonesia, and I'll tell you straight whether it's doable.
 
