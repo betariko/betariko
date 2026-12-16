@@ -19,20 +19,13 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td width="130" align="center" valign="top">
-      <img src="https://github.com/betariko.png?size=200" width="110" alt="Betariko" />
-    </td>
-    <td valign="top">
-      <h3>Betariko</h3>
-      <sub>IT Specialist · SysAdmin · Web Developer</sub>
-      <br/><br/>
-      I deliver IT projects for companies and fix tech for homes and small shops.
-      Send your need in writing, in English or Bahasa Indonesia, and I'll tell you straight whether it's doable.
-    </td>
-  </tr>
-</table>
+<img align="left" width="110" src="https://github.com/betariko.png?size=200" alt="Betariko" />
+
+**Betariko**<br/>
+I deliver IT projects for companies and fix tech for homes and small shops.
+Send your need in writing, in English or Bahasa Indonesia, and I'll tell you straight whether it's doable.
+
+<br clear="all"/>
 
 ## Services
 
@@ -49,48 +42,31 @@
 
 <div align="center">
 
-[![Send your brief](https://img.shields.io/badge/Send_your_brief_→-FFD24A?style=for-the-badge&labelColor=FFD24A&color=FFD24A&logoColor=0a0a0a)](https://t.me/betarikodigital)
+[![Send your brief](https://img.shields.io/badge/Send_your_brief_→-FFD24A?style=for-the-badge&labelColor=FFD24A&color=FFD24A)](https://t.me/betarikodigital)
 
 </div>
 
 ## How it works
 
-<div align="center">
-
-| ① Send brief | ② Straight answer | ③ Quote & deliver |
-|:---:|:---:|:---:|
-| Scope, location, timeline | Feasible or not, and why | Clear scope and price |
-
-</div>
+**1 · Send brief** — scope, location, timeline<br/>
+**2 · Straight answer** — feasible or not, and why<br/>
+**3 · Quote & deliver** — clear scope and price
 
 ## Portfolio
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://bio.betariko.com"><img src="assets/server-room.png" alt="Server Room Monitor" /></a>
-      <br/><b>Server Room Monitor</b>
-      <br/><sub>Tracks rack temperature, UPS and AC status in real time.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://bio.betariko.com"><img src="assets/perimeter.png" alt="Perimeter Security" /></a>
-      <br/><b>Perimeter Security</b>
-      <br/><sub>Site plan with camera feeds and a live intrusion event feed.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://bio.betariko.com"><img src="assets/soc.png" alt="Security Operations Center" /></a>
-      <br/><b>Security Operations Center</b>
-      <br/><sub>Collects firewall, IDS/IPS and SIEM alerts in one view.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://bio.betariko.com"><img src="assets/scada.png" alt="SCADA Plant Overview" /></a>
-      <br/><b>SCADA Plant Overview</b>
-      <br/><sub>Reactor process diagram with active alarms and temperature trend.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://bio.betariko.com"><img src="assets/server-room.png" width="49%" alt="Server Room Monitor" /></a>
+  <a href="https://bio.betariko.com"><img src="assets/perimeter.png" width="49%" alt="Perimeter Security" /></a>
+</p>
+<p align="center">
+  <a href="https://bio.betariko.com"><img src="assets/soc.png" width="49%" alt="Security Operations Center" /></a>
+  <a href="https://bio.betariko.com"><img src="assets/scada.png" width="49%" alt="SCADA Plant Overview" /></a>
+</p>
+
+**Server Room Monitor** — tracks rack temperature, UPS and AC status in real time.<br/>
+**Perimeter Security** — site plan with camera feeds and a live intrusion event feed.<br/>
+**Security Operations Center** — collects firewall, IDS/IPS and SIEM alerts in one view.<br/>
+**SCADA Plant Overview** — reactor process diagram with active alarms and temperature trend.
 
 ## Tech
 
@@ -98,24 +74,11 @@
 
 <img src="https://skillicons.dev/icons?i=linux,docker,nginx,bash,php,python,mysql,html,js,tailwind,git,github&theme=dark&perline=12" alt="tech" />
 
-![Cisco](https://img.shields.io/badge/Cisco-0a0a0a?style=for-the-badge&logo=cisco&logoColor=FFD24A)
-![MikroTik](https://img.shields.io/badge/MikroTik-0a0a0a?style=for-the-badge&logo=mikrotik&logoColor=FFD24A)
-![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0a0a0a?style=for-the-badge&logo=ubiquiti&logoColor=FFD24A)
-![OpenAI](https://img.shields.io/badge/OpenAI-0a0a0a?style=for-the-badge&logo=openai&logoColor=FFD24A)
-
 </div>
 
 ## Coverage
 
 All **38 provinces** and **101+ cities** in Indonesia. Remote everywhere, on-site by project.
-
-## Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/betariko/betariko/output/snake-yellow.svg" alt="snake" />
-
-</div>
 
 <div align="center">
 
