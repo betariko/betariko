@@ -31,44 +31,26 @@ Send your need in writing, in English or Bahasa Indonesia, and I'll tell you str
 ## Portfolio
 
 <p align="center">
-  <img src="https://bio.betariko.com/assets/project-serveroom.jpg" width="49%" alt="Server Room Monitor" />
-  <img src="https://bio.betariko.com/assets/project-perimeter-web.png" width="49%" alt="Perimeter Security" />
+  <img src="assets/portfolio-slider.gif" width="80%" alt="Portfolio slideshow: Server Room Monitor, Perimeter Security, Security Operations Center, SCADA Plant Overview, Production Line OEE, ESP32 Sensor Hub, Network Operations Center, Staff Location Tracker, Switch Monitor, Network Monitor" />
 </p>
+
+<details>
+<summary><b>Project descriptions</b></summary>
+
+<br/>
 
 **Server Room Monitor** — tracks rack temperature, UPS and AC status in real time.<br/>
-**Perimeter Security** — site plan with camera feeds and a live intrusion event feed.
-
-<p align="center">
-  <img src="https://bio.betariko.com/assets/project-soc-web.png" width="49%" alt="Security Operations Center" />
-  <img src="https://bio.betariko.com/assets/project-scada-web.png" width="49%" alt="SCADA Plant Overview" />
-</p>
-
+**Perimeter Security** — site plan with camera feeds and a live intrusion event feed.<br/>
 **Security Operations Center** — collects firewall, IDS/IPS and SIEM alerts in one view.<br/>
-**SCADA Plant Overview** — reactor process diagram with active alarms and temperature trend.
-
-<p align="center">
-  <img src="https://bio.betariko.com/assets/project-oee-web.png" width="49%" alt="Production Line OEE" />
-  <img src="https://bio.betariko.com/assets/project-esp32hub-web.png" width="49%" alt="ESP32 Sensor Hub" />
-</p>
-
+**SCADA Plant Overview** — reactor process diagram with active alarms and temperature trend.<br/>
 **Production Line OEE** — shows OEE, hourly output and downtime reasons.<br/>
-**ESP32 Sensor Hub** — manages ESP32 nodes over MQTT with OTA updates and live readings.
-
-<p align="center">
-  <img src="https://bio.betariko.com/assets/project-noc-web.png" width="49%" alt="Network Operations Center" />
-  <img src="https://bio.betariko.com/assets/project-staff-tracker-web.png" width="49%" alt="Staff Location Tracker" />
-</p>
-
+**ESP32 Sensor Hub** — manages ESP32 nodes over MQTT with OTA updates and live readings.<br/>
 **Network Operations Center** — shows WAN traffic, link utilization and device status.<br/>
-**Staff Location Tracker** — indoor floor plan showing where employees are, live.
-
-<p align="center">
-  <img src="https://bio.betariko.com/assets/project-switch-map-web.png" width="49%" alt="Switch Monitor" />
-  <img src="https://bio.betariko.com/assets/project-network-monitor-live-web.png" width="49%" alt="Network Monitor" />
-</p>
-
+**Staff Location Tracker** — indoor floor plan showing where employees are, live.<br/>
 **Switch Monitor** — map of all network switches by area, with status from syslog.<br/>
 **Network Monitor** — reads switch logs and reports port drops, loops and admin access.
+
+</details>
 
 ## Tech
 
