@@ -90,6 +90,4 @@ All **38 provinces** and **101+ cities** in Indonesia. Remote everywhere, on-sit
 
 `betarikodigital@gmail.com` · [bio.betariko.com](https://bio.betariko.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d3200,100:0a0a0a&height=90&section=footer" alt="footer" />
-
 </div>
